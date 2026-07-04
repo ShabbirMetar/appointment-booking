@@ -22,7 +22,7 @@ public class Slot {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name="service_id", nullable=false)
-    private AppService appService;
+    private AppService service;
 
     @Column(nullable = false)
     private LocalDate date;
