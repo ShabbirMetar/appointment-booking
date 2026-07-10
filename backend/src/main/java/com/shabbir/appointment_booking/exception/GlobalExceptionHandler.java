@@ -98,8 +98,9 @@ public class GlobalExceptionHandler {
     // catches anything else unexpected
     @ExceptionHandler(Exception.class)
     public ResponseEntity<ApiResponse<Void>> handleGeneral(Exception ex) {
+        ex.printStackTrace();
         return ResponseEntity
                 .status(HttpStatus.INTERNAL_SERVER_ERROR)
-                .body(ApiResponse.error("Something went wrong. Please try again."));
+                .body(ApiResponse.error(ex.getMessage()));
     }
 }

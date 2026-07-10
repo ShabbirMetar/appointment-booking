@@ -11,8 +11,10 @@ public class RegisterRequest {
     @NotBlank(message = "Email is required")
     @Email(message = "Invalid email format")
     @Pattern(
-            regexp = "^[a-zA-Z0-9._%+-]+@sot\\.pdpu\\.ac\\.in$",
-            message="only @sot.pdpu.ac.in domain email are allowed"
+//            regexp = "^[a-zA-Z0-9._%+-]+@sot\\.pdpu\\.ac\\.in$",
+//            message="only @sot.pdpu.ac.in domain email are allowed"
+            regexp = "^[a-zA-Z0-9._%+-]+@gmail\\.com$",
+            message="gmail domain are allowed"
     )
     private String email;
 

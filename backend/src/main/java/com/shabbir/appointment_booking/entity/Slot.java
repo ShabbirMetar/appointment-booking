@@ -18,7 +18,7 @@ import java.time.LocalTime;
 public class Slot {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
+    private Long id;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name="service_id", nullable=false)
@@ -37,5 +37,5 @@ public class Slot {
     private boolean isAvailable=true;
 
     @Version
-    private long version;
+    private Long version;
 }
