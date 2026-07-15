@@ -1,1 +1,1 @@
-#  College Meeting Scheduler
+#  College Meeting Scheduler(only backend)
